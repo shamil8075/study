@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Attendance Calculator</h1>
+
+    <label>Total Classes</label>
+    <input type="number" id="totalClasses" placeholder="Enter total classes">
+
+    <label>Classes Attended</label>
+    <input type="number" id="attendedClasses" placeholder="Enter attended classes">
+
+    <button onclick="calculateAttendance()">Calculate</button>
+
+    <div id="result">Attendance: --%</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
